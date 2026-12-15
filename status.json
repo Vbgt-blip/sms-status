@@ -1,1 +1,9 @@
-{"status": "hidup", "pesan": "Server ditutup. Terima kasih sudah main."}
+{
+  "status": "hidup",
+  "pesan": "Server ditutup. Terima kasih sudah main.",
+  "lostsword": {
+    "status": "hidup",
+    "pesan": "Server ditutup. Terima kasih sudah main.",
+    "pesan_en": "The server is closed. Thank you for playing."
+  }
+}
