@@ -5,5 +5,10 @@
     "status": "hidup",
     "pesan": "Server ditutup. Terima kasih sudah main.",
     "pesan_en": "The server is closed. Thank you for playing."
+  },
+  "mla": {
+    "status": "hidup",
+    "pesan": "Server ditutup. Terima kasih sudah main.",
+    "pesan_en": "The server is closed. Thank you for playing."
   }
 }
